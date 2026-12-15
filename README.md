@@ -1,9 +1,15 @@
 # ☁️ CloudSpace
+
 ### Cloud-Based File Management System
 
 CloudSpace is a cloud-based file management application built with Python and Streamlit, integrated with Supabase.
 
+## Live Demo
+
+[Open CloudSpace](https://cloudspace-10r7.onrender.com/)
+
 ## Features
+
 - User registration and login
 - Secure user-specific file storage
 - Upload and download files
@@ -14,28 +20,34 @@ CloudSpace is a cloud-based file management application built with Python and St
 - Permanently delete files
 - Dashboard with storage statistics
 
+## Screenshots
+
+### Login
+![Login](screenshots/login.png)
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### My Files
+![My Files](screenshots/my-files.png)
+
+### Favorites
+![Favorites](screenshots/favorites.png)
+
+### Trash
+![Trash](screenshots/trash.png)
+
 ## Technologies
+
 - Python
 - Streamlit
 - Supabase Authentication
 - Supabase Storage
 - GitHub
 
-## Installation
-
-1. Clone the repository.
-2. Install dependencies:
-
-   pip install -r requirements.txt
-
-3. Configure your environment variables:
-
-   SUPABASE_URL=your_supabase_url
-   SUPABASE_KEY=your_supabase_key
-
-4. Run the application:
-
-   streamlit run app.py
-
 ## Developer
-Information Systems Diploma Project
+
+**Maryam Alshahrani**
+
+Information Systems Diploma  
+Cloud Computing & Data Management
