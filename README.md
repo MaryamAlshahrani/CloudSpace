@@ -24,6 +24,23 @@ CloudSpace provides a simple and organized way to manage files through cloud sto
 - Permanently delete files
 - Dashboard with storage statistics
 
+## Screenshots
+
+### Login
+![Login](screenshots/login.JPG)
+
+### Dashboard
+![Dashboard](screenshots/Dashboard.JPG)
+
+### My Files
+![My Files](screenshots/My_file.JPG)
+
+### Favorites
+![Favorites](screenshots/Favorites.JPG)
+
+### Trash
+![Trash](screenshots/Trash.JPG)
+
 ## Technologies
 
 - Python
